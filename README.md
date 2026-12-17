@@ -16,7 +16,7 @@ configs:
 
 # SVAMI Agentic ID (AID) crosswalk
 
-Version 2026.12 · built 2026-12-11 · 2,405 hotels in 128 countries · 12 ships/yachts · 2 trains · licence CC BY 4.0
+Version 2026.12.1 · built 2026-12-18 · 2,411 hotels in 128 countries · 12 ships/yachts · 2 trains · licence CC BY 4.0
 
 **Agentic ID (AID)** is the supplier identifier used by SVAMI, a verified luxury travel knowledge hub for travel
 advisors and their AI agents. It is written **"Agentic ID (AID) AI-XXXXXX"**. This dataset maps every AID to the
@@ -36,12 +36,13 @@ code can be turned into an AID and back. It is not an industry standard; it is t
 
 This dataset covers luxury hotels, ships/yachts and luxury trains across the following hospitality groups, luxury brands, collections, and consortia, alongside independent luxury properties:
 
-1 Hotels, Accor, Airelles, Alila, Aman, Andaz, Aqua Expeditions, Atlantis, Auberge Collection, Banyan Tree, Beckons, Belmond, Bvlgari Hotels & Resorts, Capella Hotel Group, Capella Hotels and Resorts, Cheval Blanc, COMO Hotels and Resorts, Conrad Hotels & Resorts, Corinthia Hotels, Dorchester Collection, Dusit Hotels & Resorts, EDITION Hotels, Fairmont Hotels & Resorts, Four Seasons Hotels and Resorts, Hilton, Hoshino Resorts, HOSHINOYA, Hotel Indigo, Hyatt Hotels Corporation, IHG Hotels & Resorts, InterContinental Hotels & Resorts, Jumeirah, Kimpton Hotels & Restaurants, Mandarin Oriental Hotel Group, Marriott International, Maybourne Hotel Group, Miraval, Montage International, Niseko Village, Oberoi Hotels & Resorts, Oetker Hotels, One&Only, Orient Express, Park Hyatt, Patina Hotels & Resorts, Preferred Hotels & Resorts, Raffles Hotels & Resorts, Red Sea Global, Regent Hotels & Resorts, Relais & Châteaux, Rocco Forte Hotels, Rosewood Hotel Group, Shangri-La Group, Six Senses, Small Luxury Hotels of the World (SLH), Soneva, St. Regis Hotels & Resorts, Taj Hotels, The Leading Hotels of the World (LHW), The Luxury Collection, The Peninsula Hotels, The Ritz-Carlton, The Unbound Collection by Hyatt, Upper House, Vignette Collection, Waldorf Astoria Hotels & Resorts.
+1 Hotels, Accor, Airelles, Alila, Aman, Andaz, Aqua Expeditions, Atlantis, Auberge Collection, Banyan Tree, Beckons, Belmond, Bvlgari Hotels & Resorts, Capella Hotel Group, Capella Hotels and Resorts, Cheval Blanc, COMO Hotels and Resorts, Conrad Hotels & Resorts, Corinthia Hotels, Dorchester Collection, Dusit Hotels & Resorts, EDITION Hotels, Fairmont Hotels & Resorts, Four Seasons Hotels and Resorts, Hilton, Hoshino Resorts, HOSHINOYA, Hotel Indigo, Hyatt Hotels Corporation, IHG Hotels & Resorts, Imperium Luxury Collection, InterContinental Hotels & Resorts, Jumeirah, Kimpton Hotels & Restaurants, Mandarin Oriental Hotel Group, Marriott International, Maybourne Hotel Group, Miraval, Montage International, Niccolo Hotels, Niseko Village, Oberoi Hotels & Resorts, Oetker Hotels, One&Only, Orient Express, Park Hyatt, Patina Hotels & Resorts, Preferred Hotels & Resorts, Raffles Hotels & Resorts, Red Sea Global, Regent Hotels & Resorts, Relais & Châteaux, Rocco Forte Hotels, Rosewood Hotel Group, Shangri-La Group, Six Senses, Small Luxury Hotels of the World (SLH), Soneva, St. Regis Hotels & Resorts, Taj Hotels, The Leading Hotels of the World (LHW), The Luxury Collection, The Peninsula Hotels, The Ritz-Carlton, The Unbound Collection by Hyatt, Upper House, Vignette Collection, Waldorf Astoria Hotels & Resorts.
 
 Group and brand names are listed solely for factual identification. All trademarks belong to their respective owners; inclusion does not imply affiliation or endorsement.
 
 ## Browse the public directory
 
+- [Searchable Markdown Directory (all 2,411 hotels by country & group)](directory/README.md) — per-country and per-group tables with AIDs and GDS codes
 - [Agentic ID Directory](https://mytour.travel/aid) — search and resolve every luxury hotel, ship/yacht and train
 - [Luxury hotel groups](https://mytour.travel/aid/groups) · [Luxury hotels by country](https://mytour.travel/aid/countries) · [Luxury hotel awards](https://mytour.travel/aid/awards)
 
@@ -104,7 +105,7 @@ Train (`data/trains-crosswalk.jsonl`):
 
 ## Files and columns
 
-### Hotels (`data/agentic-id-crosswalk.csv`, `.jsonl` · 2,405 rows)
+### Hotels (`data/agentic-id-crosswalk.csv`, `.jsonl` · 2,411 rows)
 
 | Column | Meaning |
 | --- | --- |
@@ -113,11 +114,11 @@ Train (`data/trains-crosswalk.jsonl`):
 | `city`, `country` | English names |
 | `country_code` | ISO 3166-1 alpha-2 |
 | `status` | `operating`, `temporarily_closed`, or `pre_opening`. A closed hotel's GDS codes are left empty until it reopens and they are re-checked |
-| `sabre` | Sabre chain + property code, e.g. `LW 004778` (2,364 rows) |
-| `amadeus` | Amadeus chain + 6-character property code, e.g. `RZ USMRZR` (2,141 rows) |
-| `galileo_apollo` | Galileo / Apollo chain + property code (2,132 rows) |
-| `worldspan` | Worldspan chain + property code (1,995 rows) |
-| `website` | Official website (2,024 rows) |
+| `sabre` | Sabre chain + property code, e.g. `LW 004778` (2,369 rows) |
+| `amadeus` | Amadeus chain + 6-character property code, e.g. `RZ USMRZR` (2,146 rows) |
+| `galileo_apollo` | Galileo / Apollo chain + property code (2,137 rows) |
+| `worldspan` | Worldspan chain + property code (2,000 rows) |
+| `website` | Official website (2,030 rows) |
 
 ### Ships and yachts (`data/ships-crosswalk.csv`, `.jsonl` · 12 rows)
 

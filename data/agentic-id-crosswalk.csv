@@ -93,6 +93,7 @@ AI-0ZHP18,Qiushui Villa,Hangzhou,China,CN,operating,LX 391485,,,,
 AI-0ZPM23,Vignette Collection RIHGA Royal Hotel Osaka,Osaka,Japan,JP,operating,VT 013083,VT OSARRO,VT 00724,VT RROSA,
 AI-106T5A,Montage Big Sky,Big Sky,United States,US,operating,MN 393416,MN BZNBSR,MN G6904,MN BZNBS,https://www.montage.com/bigsky/
 AI-10QXEM,Kimpton Nine Trees Shanghai,Shanghai,China,CN,operating,KC 622396,,,,https://www.ihg.com/kimptonhotels/hotels/us/en/shanghai/shakp/hoteldetail
+AI-10T6N3,Niccolo Changsha,Changsha,China,CN,operating,YX 322607,YX CSXNCA,YX E8671,YX 3394,https://www.niccolohotels.com/en/niccolo-changsha
 AI-116QG8,"Mandarin Oriental Savoy, Zurich",Zurich,Switzerland,CH,operating,MO 604244,MO ZRHMOS,MO H9016,MO ZRHMS,
 AI-11NJYE,Shangri-La Yangzhou,Yangzhou,China,CN,operating,SG 174803,SG YTYGZH,SG 18266,SG YTYGH,https://www.shangri-la.com/en/yangzhou/shangrila/
 AI-12707A,ANA InterContinental Beppu Resort & Spa,Beppu,Japan,JP,operating,IC 323573,IC OIT62D,IC F0938,IC 9773,
@@ -731,6 +732,7 @@ AI-99QRDK,"Shangri-La Qiantan, Shanghai",Shanghai,China,CN,operating,SG 392663,S
 AI-9A49KN,Hotel Continental,Oslo,Norway,NO,operating,LW 004789,LW OSL120,LW 08392,LW 1202,https://hotelcontinental.no/
 AI-9B59ZM,"The Azure Ningbo, Vignette Collection",Ningbo,China,CN,operating,VT 165959,VT NGB7B7,VT 91583,VT 6071,https://www.ihg.com/vignettecollection/hotels/us/en/ningbo/ngbha/hoteldetail：777
 AI-9BMG7A,InterContinental Chiang Mai The Mae Ping,Chiang Mai,Thailand,TH,operating,IC 286575,IC CNX8FA,IC H3726,IC 2298,
+AI-9C6AHG,Niccolo Chengdu,Chengdu,China,CN,operating,YX 281416,YX CTUNIC,YX B2362,YX MPNI,https://www.niccolohotels.com/en/niccolo-chengdu
 AI-9DFHFF,Four Seasons Residence Club San Diego Aviara,Carlsbad,United States,US,operating,FS 003700,,,,https://www.fourseasons.com/northsandiego/
 AI-9E9S3Z,"Las Casitas, A Belmond Hotel, Colca Canyon",Colca Valley,Peru,PE,operating,OE 040499,,,,
 AI-9ENP7R,Four Seasons Resort and Residences Los Cabos at Costa Palmas,La Ribera,Mexico,MX,operating,FS 324764,FS SJD694,FS F0694,FS 32476,https://www.fourseasons.com/loscabos/
@@ -1268,6 +1270,7 @@ AI-GBXKAA,"Mandarin Oriental, Guangzhou",Guangzhou,China,CN,operating,MO 154220,
 AI-GCK0Z6,Terme di Saturnia Natural SPA & Golf Resort,Saturnia,Italy,IT,operating,LW 029753,LW ROMHTE,LW 72013,,https://www.termedisaturnia.it/
 AI-GCVKBA,Banyan Tree AlUla,AlUla,Saudi Arabia,SA,operating,BY 286402,BY ULHBTA,BY H3505,BY BTULH,https://www.banyantree.com/saudi-arabia/alula
 AI-GD3SE3,"Sanctuary Cap Cana, a Luxury Collection Resort, Dominican Republic, Adult All-Inclusive",Cap Cana,Dominican Republic,DO,operating,IM 175642,,,,https://www.marriott.com/en-us/hotels/pujlc/overview/
+AI-GDBPG7,Fiordland Lodge,Te Anau,New Zealand,NZ,operating,,,,,https://www.fiordlandlodge.co.nz/
 AI-GDRYGW,Solage,Napa Valley,United States,US,operating,AU 077719,,,,https://auberge.com/solage/
 AI-GE0GQG,Hotel Eden,Rome,Italy,IT,operating,DC 004712,DC ROM104,DC 05824,DC 2104,https://www.dorchestercollection.com/rome/hotel-eden
 AI-GEEM4Q,Four Seasons Resort Sharm El Sheikh,Sharm El Sheikh,Egypt,EG,operating,FS 040659,FS SSH630,FS 86630,FS 40659,https://www.fourseasons.com/sharmelsheikh/
@@ -1656,6 +1659,7 @@ AI-NK5127,InterContinental The Willard Washington D.C.,Washington,United States,
 AI-NK92D0,The Newbury Boston,Boston,United States,US,operating,LW 383162,LW BOSNBO,LW F7967,LW BOSNB,https://www.thenewburyboston.com/
 AI-NKB30M,The St. Regis Bora Bora Resort,Bora Bora,French Polynesia,PF,operating,XR 069035,XR BOB743,XR 77637,XR 1743,https://www.marriott.com/en-us/hotels/bobxr/overview/
 AI-NKWP82,1 Hotel & Homes San Miguel de Allende,San Miguel de Allende,Mexico,MX,pre_opening,,,,,https://www.1hotels.com/sprouting-soon
+AI-NM9WHM,Capella Nanjing,Nanjing,China,CN,pre_opening,CJ 626823,CJ NKGCAP,CJ DM954,CJ 07022,https://capellahotels.com/en/capella-nanjing
 AI-NMF92T,THE THIEF,Oslo,Norway,NO,operating,PH 167799,PH OSLTTH,PH 30717,PH OSLTT,https://thethief.com/en/
 AI-NMNDKA,Hotel Castello di Reschio,Lisciano Niccone,Italy,IT,operating,LX 328362,LX PEGCDR,LX F5654,LX PEGCD,https://www.reschio.com/
 AI-NN3D8V,Raffles London at The OWO,London,United Kingdom,GB,operating,YR 600614,YR LONRLA,YR H5342,YR RLLON,https://www.raffles.com/london/
@@ -1748,6 +1752,7 @@ AI-PVCV0M,Banyan Tree Krabi,Krabi,Thailand,TH,operating,BY 389804,BY KBVTRE,BY G
 AI-PW8SHC,The Peninsula Bangkok,Bangkok,Thailand,TH,operating,PN 048104,PN BKK831,PN 57899,PN 1831,
 AI-PW9DTX,Jumeirah Guangzhou,Guangzhou,China,CN,operating,JT 325801,JT CANJGH,JT F4537,JT CANJG,https://www.jumeirah.com/en/stay/guangzhou/jumeirah-guangzhou
 AI-PWBV44,Carillon Miami Wellness Resort,Miami Beach,United States,US,operating,PH 011277,PH MIAMWR,PH 57661,PH MIAMW,https://www.carillonhotel.com/
+AI-PWQK8E,Niccolo Chongqing,Chongqing,China,CN,operating,YX 317763,YX CKGNOC,YX E1969,YX CKGNC,https://www.niccolohotels.com/en/niccolo-chongqing
 AI-PY14VW,"The Ritz-Carlton, Dubai",Dubai,United Arab Emirates,AE,operating,RZ 017799,,,,https://www.marriott.com/en-us/hotels/dxbrz/overview/
 AI-PYHXPQ,"Reges, a Luxury Collection Resort & Spa, Cesme",Izmir,Turkiye,TR,operating,LC 327597,,,,https://www.marriott.com/en-us/hotels/adblc/overview/
 AI-PYSQ3K,The St. Regis Shanghai Jingan,Shanghai,China,CN,operating,XR 314370,XR SHA395,XR D4122,XR 4395,https://www.marriott.com/en-us/hotels/shaxr/overview/
@@ -1970,6 +1975,7 @@ AI-SS476M,The St. Regis Belgrade,Belgrade,Serbia,RS,operating,XR 604882,XR BEGXR
 AI-SSHHXR,ESPACIO The Jewel of Waikiki,Honolulu,United States,US,operating,LW 328427,LW HNLETE,LW F6015,LW ETJ80,https://www.espaciowaikiki.com/
 AI-SSKHJ9,Mt Cook Lakeside Retreat,Ben Ohau,New Zealand,NZ,operating,LX 619872,LX CHCMTC,LX DK106,LX A0185,https://www.mtcookretreat.nz/
 AI-SSQCY7,"The Hythe, a Luxury Collection Resort, Vail",Vail,United States,US,operating,LC 033999,LC EGELCK,LC 58016,LC EGELC,https://www.marriott.com/en-us/hotels/egelc/overview/
+AI-SSTH1H,Niccolo Suzhou,Suzhou,China,CN,operating,YX 391143,YX SZVNIC,YX G4344,YX WUXNI,https://www.niccolohotels.com/en/niccolo-suzhou
 AI-ST12KV,InterContinental New York Barclay,New York,United States,US,operating,IC 001120,IC NYCICA,IC 19207,IC NYCHA,
 AI-ST7NQ4,Kimpton Hotel Monaco Salt Lake City,Salt Lake City,United States,US,operating,KC 011407,KC SLCHMO,KC 09419,KC SLCHM,
 AI-STJCZ3,"Castiglion del Bosco, A Rosewood Hotel",Montalcino,Italy,IT,operating,RW 131244,RW FLRD8S,RW 03903,RW SAYCD,https://www.rosewoodhotels.com/en/castiglion-del-bosco

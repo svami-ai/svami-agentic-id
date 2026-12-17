@@ -1,0 +1,57 @@
+# Mandarin Oriental Hotel Group
+
+49 hotels · Version 2026.12.1 · Built 2026-12-18 · Licence CC BY 4.0
+
+[Browse live on SVAMI](https://mytour.travel/aid/groups/mandarin-oriental) · [Directory index](../README.md) · [Dataset overview](../../README.md)
+
+| Property | City | Country | Agentic ID | Status | Sabre | Amadeus | Galileo / Apollo | Worldspan |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| [Emirates Palace Mandarin Oriental](https://mytour.travel/aid/AI-KWK63Y) | Abu Dhabi | [United Arab Emirates](https://mytour.travel/aid/countries/united-arab-emirates) | `AI-KWK63Y` | operating | `MO 006088` | `MO AUHKEM` | `MO 67121` | `MO AUHKE` |
+| [Mandarin Oriental Al Faisaliah, Riyadh](https://mytour.travel/aid/AI-5NP491) | Riyadh | [Saudi Arabia](https://mytour.travel/aid/countries/saudi-arabia) | `AI-5NP491` | operating | `MO 002904` | `MO RUH151` | `MO 18592` | `MO 6151` |
+| [Mandarin Oriental Bosphorus, Istanbul](https://mytour.travel/aid/AI-XMBFCR) | Istanbul | [Turkiye](https://mytour.travel/aid/countries/turkiye) | `AI-XMBFCR` | operating | `MO 389818` | `MO ISTMOB` | `MO G2829` | `MO ISTMO` |
+| [Mandarin Oriental Conservatorium, Amsterdam](https://mytour.travel/aid/AI-3RCKKH) | Amsterdam | [Netherlands](https://mytour.travel/aid/countries/netherlands) | `AI-3RCKKH` | operating | `MO 001486` | — | — | — |
+| [Mandarin Oriental Downtown, Dubai](https://mytour.travel/aid/AI-N4427X) | Dubai | [United Arab Emirates](https://mytour.travel/aid/countries/united-arab-emirates) | `AI-N4427X` | operating | `MO 611103` | `MO DXBMOD` | `MO DG827` | `MO 06689` |
+| [Mandarin Oriental Hyde Park, London](https://mytour.travel/aid/AI-NWCAQD) | London | [United Kingdom](https://mytour.travel/aid/countries/united-kingdom) | `AI-NWCAQD` | operating | `MO 004068` | `MO LONHPK` | `MO 78572` | `MO LON` |
+| [Mandarin Oriental Jumeira, Dubai](https://mytour.travel/aid/AI-ZZG8C8) | Dubai | [United Arab Emirates](https://mytour.travel/aid/countries/united-arab-emirates) | `AI-ZZG8C8` | operating | `MO 314619` | `MO DXBMOJ` | `MO E5537` | `MO DXBMJ` |
+| [Mandarin Oriental Lutetia, Paris](https://mytour.travel/aid/AI-4AC0XE) | Paris | [France](https://mytour.travel/aid/countries/france) | `AI-4AC0XE` | operating | `MO 317693` | `MO PAR650` | `MO E3214` | `MO 0650` |
+| [Mandarin Oriental Makati, Manila](https://mytour.travel/aid/AI-JD1XDR) | Makati City | [Philippines](https://mytour.travel/aid/countries/philippines) | `AI-JD1XDR` | pre_opening | `MO 624062` | `MO MNLMKT` | `MO DL916` | `MO 06696` |
+| [Mandarin Oriental Mayfair, London](https://mytour.travel/aid/AI-WXCCEC) | London | [United Kingdom](https://mytour.travel/aid/countries/united-kingdom) | `AI-WXCCEC` | operating | `MO 396892` | `MO LONMOM` | `MO H1453` | `MO LHRMY` |
+| [Mandarin Oriental Palace, Luzern](https://mytour.travel/aid/AI-8FMGRY) | Lucerne | [Switzerland](https://mytour.travel/aid/countries/switzerland) | `AI-8FMGRY` | operating | `MO 397065` | `MO QLJMOP` | `MO H1159` | `MO ZRHMO` |
+| [Mandarin Oriental Pudong, Shanghai](https://mytour.travel/aid/AI-4W99AR) | Shanghai | [China](https://mytour.travel/aid/countries/china) | `AI-4W99AR` | operating | `MO 168451` | `MO SHAMAN` | `MO 50928` | `MO PVGMA` |
+| [Mandarin Oriental Punta Negra, Mallorca](https://mytour.travel/aid/AI-52HTEZ) | Mallorca | [Spain](https://mytour.travel/aid/countries/spain) | `AI-52HTEZ` | operating | `MO 616618` | `MO PMIMOM` | `MO DI964` | `MO 06695` |
+| [Mandarin Oriental Qianmen, Beijing](https://mytour.travel/aid/AI-J5B6W1) | Beijing | [China](https://mytour.travel/aid/countries/china) | `AI-J5B6W1` | operating | `MO 608850` | `MO PEKQIA` | `MO I4230` | `MO PEKQI` |
+| [Mandarin Oriental Ritz, Madrid](https://mytour.travel/aid/AI-K791SC) | Madrid | [Spain](https://mytour.travel/aid/countries/spain) | `AI-K791SC` | operating | `MO 013158` | `MO MAD404` | `MO 77984` | `MO 1404` |
+| [Mandarin Oriental Savoy, Zurich](https://mytour.travel/aid/AI-116QG8) | Zurich | [Switzerland](https://mytour.travel/aid/countries/switzerland) | `AI-116QG8` | operating | `MO 604244` | `MO ZRHMOS` | `MO H9016` | `MO ZRHMS` |
+| [Mandarin Oriental The Landmark, Hong Kong](https://mytour.travel/aid/AI-HE2T1C) | Hong Kong | [China (Hong Kong SAR)](https://mytour.travel/aid/countries/china-hong-kong-sar) | `AI-HE2T1C` | operating | `MO 046079` | `MO HKGLMO` | `MO 29463` | `MO HKGLM` |
+| [Mandarin Oriental Wangfujing, Beijing](https://mytour.travel/aid/AI-N7HVGH) | Beijing | [China](https://mytour.travel/aid/countries/china) | `AI-N7HVGH` | operating | `MO 320144` | `MO BJSMOW` | `MO E5020` | `MO PEKMW` |
+| [Mandarin Oriental, Bangkok](https://mytour.travel/aid/AI-TWBE8S) | Bangkok | [Thailand](https://mytour.travel/aid/countries/thailand) | `AI-TWBE8S` | operating | `MO 004704` | `MO BKK888` | `MO 07779` | `MO 6688` |
+| [Mandarin Oriental, Barcelona](https://mytour.travel/aid/AI-W50FNX) | Barcelona | [Spain](https://mytour.travel/aid/countries/spain) | `AI-W50FNX` | operating | `MO 114819` | `MO BCNMB1` | `MO 99989` | `MO BCNMB` |
+| [Mandarin Oriental, Bodrum](https://mytour.travel/aid/AI-5MPYDB) | Bodrum | [Turkiye](https://mytour.travel/aid/countries/turkiye) | `AI-5MPYDB` | operating | `MO 220203` | `MO BJVMOB` | `MO A4927` | `MO BJVCK` |
+| [Mandarin Oriental, Boston](https://mytour.travel/aid/AI-CARCP4) | Boston | [United States](https://mytour.travel/aid/countries/united-states) | `AI-CARCP4` | operating | `MO 046356` | `MO BOSMOB` | `MO 73012` | `MO BOSMO` |
+| [Mandarin Oriental, Canouan](https://mytour.travel/aid/AI-KKKRAH) | Canouan | [Saint Vincent and the Grenadines](https://mytour.travel/aid/countries/saint-vincent-and-the-grenadines) | `AI-KKKRAH` | operating | `MO 317685` | `MO CIWCAN` | `MO E1910` | `MO CIWCA` |
+| [Mandarin Oriental, Costa Navarino](https://mytour.travel/aid/AI-BMX8BV) | Costa Navarino | [Greece](https://mytour.travel/aid/countries/greece) | `AI-BMX8BV` | operating | `MO 601203` | `MO KLXMCN` | `MO H5685` | `MO KLXCN` |
+| [Mandarin Oriental, Desaru Coast](https://mytour.travel/aid/AI-7GEQGP) | Desaru Coast | [Malaysia](https://mytour.travel/aid/countries/malaysia) | `AI-7GEQGP` | operating | `MO 327646` | `MO JHBODC` | `MO F5088` | `MO JHBOC` |
+| [Mandarin Oriental, Doha](https://mytour.travel/aid/AI-FAK1BH) | Doha | [Qatar](https://mytour.travel/aid/countries/qatar) | `AI-FAK1BH` | operating | `MO 311033` | `MO DOHMOD` | `MO C8174` | `MO DOHMO` |
+| [Mandarin Oriental, Geneva](https://mytour.travel/aid/AI-VZ0JF8) | Geneva | [Switzerland](https://mytour.travel/aid/countries/switzerland) | `AI-VZ0JF8` | operating | `MO 013149` | `MO GVAMO1` | `MO 08455` | `MO GVAMO` |
+| [Mandarin Oriental, Guangzhou](https://mytour.travel/aid/AI-GBXKAA) | Guangzhou | [China](https://mytour.travel/aid/countries/china) | `AI-GBXKAA` | operating | `MO 154220` | `MO CANMOG` | `MO 61674` | `MO CANMO` |
+| [Mandarin Oriental, Hangzhou](https://mytour.travel/aid/AI-Q185ZN) | Hangzhou | [China](https://mytour.travel/aid/countries/china) | `AI-Q185ZN` | pre_opening | `MO 625751` | `MO HGHHGZ` | `MO DN065` | `MO 06699` |
+| [Mandarin Oriental, Hong Kong](https://mytour.travel/aid/AI-3EAGR6) | Hong Kong | [China (Hong Kong SAR)](https://mytour.travel/aid/countries/china-hong-kong-sar) | `AI-3EAGR6` | operating | `MO 004705` | `MO HKG444` | `MO 07780` | `MO 6408` |
+| [Mandarin Oriental, Jakarta](https://mytour.travel/aid/AI-2Q9PAX) | Jakarta | [Indonesia](https://mytour.travel/aid/countries/indonesia) | `AI-2Q9PAX` | operating | `MO 004747` | `MO JKT777` | `MO 07782` | `MO 6184` |
+| [Mandarin Oriental, Kuala Lumpur](https://mytour.travel/aid/AI-KDP56G) | Kuala Lumpur | [Malaysia](https://mytour.travel/aid/countries/malaysia) | `AI-KDP56G` | operating | `MO 030521` | `MO KULMOK` | `MO 78223` | `MO MOKUL` |
+| [Mandarin Oriental, Lago di Como](https://mytour.travel/aid/AI-JK0JRX) | Lake Como | [Italy](https://mytour.travel/aid/countries/italy) | `AI-JK0JRX` | operating | `MO 014447` | `MO QCM233` | `MO 64172` | `MO 46233` |
+| [Mandarin Oriental, Macau](https://mytour.travel/aid/AI-BV7N7B) | Macau | [China (Macau SAR)](https://mytour.travel/aid/countries/china-macau-sar) | `AI-BV7N7B` | operating | `MO 023268` | `MO MFMMOM` | `MO 31165` | `MO 44667` |
+| [Mandarin Oriental, Marrakech](https://mytour.travel/aid/AI-H2JCBN) | Marrakech | [Morocco](https://mytour.travel/aid/countries/morocco) | `AI-H2JCBN` | operating | `MO 227438` | — | — | — |
+| [Mandarin Oriental, Milan](https://mytour.travel/aid/AI-X6RJ72) | Milan | [Italy](https://mytour.travel/aid/countries/italy) | `AI-X6RJ72` | operating | `MO 263862` | `MO MILMAN` | `MO B1710` | `MO LINMA` |
+| [Mandarin Oriental, Munich](https://mytour.travel/aid/AI-RSTG3E) | Munich | [Germany](https://mytour.travel/aid/countries/germany) | `AI-RSTG3E` | operating | `MO 019001` | `MO MUC222` | `MO 30758` | `MO MUCMO` |
+| [Mandarin Oriental, Muscat](https://mytour.travel/aid/AI-WZQPRX) | Muscat | [Oman](https://mytour.travel/aid/countries/oman) | `AI-WZQPRX` | operating | `MO 604109` | `MO MCTMOM` | `MO H8873` | `MO MCTMO` |
+| [Mandarin Oriental, New York](https://mytour.travel/aid/AI-TM64YD) | New York | [United States](https://mytour.travel/aid/countries/united-states) | `AI-TM64YD` | operating | `MO 050147` | `MO NYCMO1` | `MO 55033` | `MO NYCMO` |
+| [Mandarin Oriental, Paris](https://mytour.travel/aid/AI-KBMA2E) | Paris | [France](https://mytour.travel/aid/countries/france) | `AI-KBMA2E` | operating | `MO 139230` | `MO PARMOP` | `MO 89944` | `MO CDGMO` |
+| [Mandarin Oriental, Prague](https://mytour.travel/aid/AI-RABW7Z) | Prague | [Czech Republic](https://mytour.travel/aid/countries/czech-republic) | `AI-RABW7Z` | operating | `MO 069252` | `MO PRGMO1` | `MO 78452` | `MO PRGMO` |
+| [Mandarin Oriental, Santiago](https://mytour.travel/aid/AI-8703H4) | Santiago | [Chile](https://mytour.travel/aid/countries/chile) | `AI-8703H4` | operating | `MO 031399` | `MO SCLICH` | `MO 00942` | `MO SANTI` |
+| [Mandarin Oriental, Sanya](https://mytour.travel/aid/AI-DG80C1) | Sanya | [China](https://mytour.travel/aid/countries/china) | `AI-DG80C1` | operating | `MO 027959` | `MO SYXSAN` | `MO 53181` | `MO SYXSA` |
+| [Mandarin Oriental, Shenzhen](https://mytour.travel/aid/AI-FMF990) | Shenzhen | [China](https://mytour.travel/aid/countries/china) | `AI-FMF990` | operating | `MO 394896` | `MO SZXMOS` | `MO G8532` | `MO SZXMO` |
+| [Mandarin Oriental, Singapore](https://mytour.travel/aid/AI-KYFNCC) | Singapore | [Singapore](https://mytour.travel/aid/countries/singapore) | `AI-KYFNCC` | operating | `MO 002323` | `MO SIN666` | `MO 07786` | `MO 1134` |
+| [Mandarin Oriental, Taipei](https://mytour.travel/aid/AI-5FNMZS) | Taipei | [Taiwan, China](https://mytour.travel/aid/countries/taiwan-china) | `AI-5FNMZS` | operating | `MO 188152` | `MO TPEMNO` | `MO 24136` | `MO TPEMD` |
+| [Mandarin Oriental, Tokyo](https://mytour.travel/aid/AI-A2XT4Q) | Tokyo | [Japan](https://mytour.travel/aid/countries/japan) | `AI-A2XT4Q` | operating | `MO 033056` | `MO TYOMOR` | `MO 48552` | `MO TYOMO` |
+| [Mandarin Oriental, Vienna](https://mytour.travel/aid/AI-QX79TH) | Vienna | [Austria](https://mytour.travel/aid/countries/austria) | `AI-QX79TH` | operating | `MO 614962` | `MO VIEMOV` | `MO DI425` | `MO 06693` |
+| [Old Cataract, Aswan](https://mytour.travel/aid/AI-9HZZV2) | Aswan | [Egypt](https://mytour.travel/aid/countries/egypt) | `AI-9HZZV2` | operating | `MO 018874` | `MO ASWOLD` | `MO 56898` | `MO SFSAW` |
